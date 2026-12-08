@@ -76,3 +76,20 @@ links to `#/path` and `main.tsx` restores the clean URL.
 
 > Verify/update the domain in `index.html` (canonical, OG/Twitter URLs),
 > `public/sitemap.xml` and `public/robots.txt` before going live.
+
+### GoDaddy cPanel
+
+This is a static Vite site; do not run `npm run dev` as the production server.
+Run `npm run build`, then upload the **contents** of `dist/` to the domain's
+document root (usually `public_html/`) using cPanel File Manager. The build
+includes `.htaccess` rewrite rules so direct visits to React Router pages load
+correctly. In cPanel, make sure the domain's document root contains `index.html`
+and the `assets/` directory.
+
+### GoDaddy App Platform
+
+The app's `dev` script detects `NODE_ENV=production` and serves the production
+build on `0.0.0.0`, using GoDaddy's `PORT` environment variable. Keep the
+platform build command as `NODE_ENV=production npm run build` and the serve
+command as `NODE_ENV=production npm run dev`. The build must complete before
+the serve command starts.
