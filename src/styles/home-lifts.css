@@ -1,0 +1,294 @@
+/* ===== Home Lifts Page Styles ===== */
+
+.home-lifts-intro {
+  padding: clamp(60px, 8vw, 90px) 0 clamp(40px, 6vw, 70px);
+  background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);
+}
+
+.home-lifts-intro-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.home-lifts-intro-content .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.home-lifts-intro-content h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 20px;
+  color: var(--brand);
+  letter-spacing: -0.02em;
+}
+
+.home-lifts-intro-content p {
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  color: var(--ink-muted);
+  line-height: 1.8;
+}
+
+.home-lift-tech {
+  padding: clamp(70px, 9vw, 110px) 0;
+  background: #fff;
+}
+
+.home-lift-tech-alt {
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.home-lift-tech-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: center;
+}
+
+.home-lift-tech-alt .home-lift-tech-grid {
+  grid-template-columns: 0.95fr 1.05fr;
+}
+
+.home-lift-tech-content .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.home-lift-tech-content h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-bottom: 12px;
+  color: var(--brand);
+  letter-spacing: -0.02em;
+}
+
+.home-lift-tech-tagline {
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.home-lift-tech-desc {
+  font-size: 1.05rem;
+  color: var(--ink);
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.home-lift-tech-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.home-lift-advantages {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 32px;
+  list-style: none;
+  padding: 0;
+}
+
+.home-lift-advantages li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 1rem;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+.home-lift-advantages li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), #fb923c);
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.12);
+}
+
+.home-lift-tech-cta {
+  margin-top: 36px;
+}
+
+.home-lift-image-wrapper {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(7, 27, 58, 0.18);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.home-lift-image-wrapper:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 40px 80px rgba(7, 27, 58, 0.25);
+}
+
+.home-lift-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.home-lift-comparison {
+  padding: clamp(70px, 9vw, 110px) 0;
+  background: #fff;
+}
+
+.home-lift-comparison-header {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.home-lift-comparison-header .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.home-lift-comparison-header h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-bottom: 16px;
+  color: var(--brand);
+  letter-spacing: -0.02em;
+}
+
+.home-lift-comparison-header p {
+  font-size: clamp(1.05rem, 1.7vw, 1.15rem);
+  color: var(--ink-muted);
+}
+
+.comparison-table-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(7, 27, 58, 0.12);
+  border: 1px solid var(--line);
+}
+
+.comparison-table thead {
+  background: linear-gradient(135deg, var(--brand) 0%, #0a1f3d 100%);
+}
+
+.comparison-table thead th {
+  padding: 22px 28px;
+  text-align: left;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  border: none;
+}
+
+.comparison-table thead th:first-child {
+  width: 28%;
+}
+
+.comparison-table tbody tr {
+  transition: background var(--transition-fast);
+}
+
+.comparison-table tbody tr:hover {
+  background: rgba(249, 115, 22, 0.04);
+}
+
+.comparison-table tbody tr:not(:last-child) {
+  border-bottom: 1px solid var(--line);
+}
+
+.comparison-table tbody td {
+  padding: 20px 28px;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.7;
+  border: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.comparison-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.comparison-table tbody td:first-child {
+  background: rgba(7, 27, 58, 0.02);
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.comparison-note {
+  margin-top: 18px;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  text-align: center;
+  font-style: italic;
+}
+
+@media (max-width: 1080px) {
+  .home-lift-tech-grid,
+  .home-lift-tech-alt .home-lift-tech-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .home-lift-tech-alt .home-lift-tech-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .comparison-table thead th,
+  .comparison-table tbody td {
+    padding: 16px 18px;
+    font-size: 0.95rem;
+  }
+  
+  .comparison-table thead th {
+    font-size: 0.98rem;
+  }
+  
+  .home-lift-image-wrapper img {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 640px) {
+  .comparison-table {
+    font-size: 0.9rem;
+  }
+  
+  .comparison-table thead th,
+  .comparison-table tbody td {
+    padding: 14px 12px;
+  }
+  
+  .home-lift-advantages li {
+    font-size: 0.98rem;
+  }
+}
+
+/* ===== Home Lifts Video Section ===== */
+.home-lifts-video {
+  padding: clamp(50px, 7vw, 80px) 0;
+  background: #fff;
+}
+
+.home-lifts-video .video-player {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 16px;
+  box-shadow: 0 30px 80px rgba(7, 27, 58, 0.25);
+}

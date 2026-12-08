@@ -1,0 +1,110 @@
+/* ===== Solutions ===== */
+/* Solutions grid: 2-large-per-row premium catalogue style */
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(20px, 2.8vw, 32px);
+}
+
+/* Solutions detail page styles in sections6.css & corporate.css */
+
+/* ===== Services ===== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(18px, 2.4vw, 26px);
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  height: 100%;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--slate-300);
+}
+
+.service-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--orange-100);
+  color: var(--accent-dark);
+  margin-bottom: 18px;
+}
+
+.service-card-title {
+  font-size: 1.12rem;
+  margin-bottom: 8px;
+}
+
+.service-card-text {
+  font-size: 14.5px;
+  color: var(--ink-muted);
+}
+
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(18px, 2.4vw, 26px);
+}
+
+.service-detail-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+}
+
+.service-detail-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.service-detail-head .service-icon {
+  margin-bottom: 0;
+  flex: 0 0 auto;
+}
+
+.service-detail-title {
+  font-size: 1.18rem;
+}
+
+.service-detail-summary {
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+
+.service-detail-facts {
+  display: grid;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+
+.service-detail-facts dt {
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-dark);
+  margin-bottom: 3px;
+}
+
+.service-detail-facts dd {
+  font-size: 14.5px;
+  color: var(--ink-muted);
+}

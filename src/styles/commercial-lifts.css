@@ -1,0 +1,368 @@
+/* ===== Commercial Lifts Page Styles ===== */
+
+.commercial-lifts-intro {
+  padding: clamp(60px, 8vw, 90px) 0 clamp(40px, 6vw, 70px);
+  background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);
+}
+
+.commercial-lifts-intro-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.commercial-lifts-intro-content .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.commercial-lifts-intro-content h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 20px;
+  color: var(--brand);
+  letter-spacing: -0.02em;
+}
+
+.commercial-lifts-intro-content p {
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  color: var(--ink-muted);
+  line-height: 1.8;
+}
+
+.commercial-product-showcase {
+  padding: clamp(70px, 9vw, 110px) 0;
+  background: #fff;
+}
+
+.showcase-header {
+  max-width: 900px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.showcase-header .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.showcase-header h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--brand);
+  letter-spacing: -0.02em;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(30px, 4vw, 50px);
+}
+
+.showcase-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(7, 27, 58, 0.15);
+  border: 1px solid var(--line);
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.showcase-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 35px 80px rgba(7, 27, 58, 0.25);
+}
+
+.showcase-card-image {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+}
+
+.showcase-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.showcase-card:hover .showcase-card-image img {
+  transform: scale(1.08);
+}
+
+.showcase-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(7, 27, 58, 0.7) 100%);
+}
+
+.showcase-card-body {
+  padding: 32px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.showcase-card-body h3 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  color: var(--brand);
+}
+
+.showcase-card-body > p {
+  color: var(--ink);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.showcase-highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: grid;
+  gap: 10px;
+}
+
+.showcase-highlights li {
+  position: relative;
+  padding-left: 24px;
+  font-size: 0.95rem;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.showcase-highlights li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.showcase-btn {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  background: var(--brand);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: background var(--transition), transform var(--transition);
+  align-self: flex-start;
+}
+
+.showcase-btn:hover {
+  background: var(--navy-700);
+  transform: translateX(4px);
+}
+
+.commercial-lift-detail {
+  padding: clamp(70px, 9vw, 110px) 0;
+  background: #fff;
+}
+
+.commercial-lift-detail-alt {
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.commercial-lift-detail-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: center;
+}
+
+.commercial-lift-detail-alt .commercial-lift-detail-grid {
+  grid-template-columns: 0.95fr 1.05fr;
+}
+
+.commercial-lift-detail-content .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.commercial-lift-detail-content h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-bottom: 12px;
+  color: var(--brand);
+  letter-spacing: -0.02em;
+}
+
+.commercial-lift-detail-tagline {
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.commercial-lift-detail-desc {
+  font-size: 1.05rem;
+  color: var(--ink);
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.commercial-lift-detail-content h3 {
+  font-size: 1.3rem;
+  margin: 28px 0 18px;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.commercial-lift-features {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 24px;
+  list-style: none;
+  padding: 0;
+}
+
+.commercial-lift-features li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 1rem;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+.commercial-lift-features li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), #fb923c);
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.12);
+}
+
+.application-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.application-tags span {
+  padding: 8px 16px;
+  background: rgba(7, 27, 58, 0.06);
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  color: var(--brand);
+  font-weight: 500;
+}
+
+.commercial-lift-detail-cta {
+  margin-top: 36px;
+}
+
+.commercial-lift-image-wrapper {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(7, 27, 58, 0.18);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.commercial-lift-image-wrapper:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 40px 80px rgba(7, 27, 58, 0.25);
+}
+
+.commercial-lift-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.commercial-comparison {
+  padding: clamp(70px, 9vw, 110px) 0;
+  background: #fff;
+}
+
+.commercial-comparison-header {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.commercial-comparison-header .eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.commercial-comparison-header h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--brand);
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 1080px) {
+  .commercial-lift-detail-grid,
+  .commercial-lift-detail-alt .commercial-lift-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .commercial-lift-detail-alt .commercial-lift-detail-image {
+    order: -1;
+  }
+  
+  .showcase-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .commercial-lift-image-wrapper img {
+    min-height: 280px;
+  }
+  
+  .showcase-card-image {
+    height: 220px;
+  }
+  
+  .showcase-card-body {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .application-tags {
+    gap: 8px;
+  }
+  
+  .application-tags span {
+    font-size: 0.85rem;
+    padding: 6px 12px;
+  }
+  
+  .commercial-lift-features li {
+    font-size: 0.98rem;
+  }
+}
+
+/* ===== Commercial Video Section ===== */
+.commercial-video {
+  padding: clamp(50px, 7vw, 80px) 0;
+  background: #fff;
+}
+
+.commercial-video .video-player {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 16px;
+  box-shadow: 0 30px 80px rgba(7, 27, 58, 0.25);
+}

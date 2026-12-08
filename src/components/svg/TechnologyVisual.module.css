@@ -1,0 +1,489 @@
+/**
+ * Premium MTB IoT Elevator Ecosystem Visual Styles
+ * Elevator-centric design with subtle IoT connectivity layer
+ * Navy-first, orange accent only, no dashboard aesthetics, no duplicate cards
+ */
+
+:root {
+  --navy: #071b3a;
+  --accent: #f97316;
+  --white: #ffffff;
+  --line: #d9e1ea;
+  --ink-muted: #6b7a8d;
+  --ink: #1a2a3a;
+  --flow-color: #64a8e8;
+  --bg-soft: #f0f4f8;
+}
+
+/* Main Wrapper */
+.visualWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  min-height: 580px;
+  margin-inline: auto;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #f8fafd 0%, #eef3f8 100%);
+  overflow: hidden;
+}
+
+/* Subtle Architectural Grid Background */
+.gridOverlay {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(7, 27, 58, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(7, 27, 58, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Elevator Wrapper - Primary Visual Object */
+.elevatorWrapper {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(24px, 4vw, 48px);
+}
+
+.elevatorImage {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 
+    0 24px 48px rgba(7, 27, 58, 0.18),
+    0 8px 16px rgba(7, 27, 58, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transition: transform 600ms ease, box-shadow 400ms ease;
+}
+
+.visualWrapper:hover .elevatorImage {
+  transform: scale(1.015);
+  box-shadow: 
+    0 32px 64px rgba(7, 27, 58, 0.22),
+    0 12px 24px rgba(7, 27, 58, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* Subtle shaft architectural context behind elevator */
+.shaftOverlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 85%;
+  height: 95%;
+  max-width: 460px;
+  background: linear-gradient(180deg, rgba(7, 27, 58, 0.04) 0%, transparent 40%, rgba(7, 27, 58, 0.03) 100%);
+  border-radius: 20px;
+  border-left: 1px solid rgba(7, 27, 58, 0.08);
+  border-right: 1px solid rgba(7, 27, 58, 0.08);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* MTB IoT Badge - Compact Technology Label */
+.iotBadge {
+  position: absolute;
+  top: clamp(16px, 2.5vw, 28px);
+  right: clamp(16px, 2.5vw, 28px);
+  z-index: 10;
+}
+
+.badgeInner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  padding: 14px 18px;
+  background: var(--navy);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 
+    0 8px 24px rgba(7, 27, 58, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+  backdrop-filter: blur(8px);
+}
+
+.badgeHeader {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.badgeTag {
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.badgeSignal {
+  width: 20px;
+  height: 20px;
+  color: var(--white);
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.badgeText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  text-align: right;
+}
+
+.badgeTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+}
+
+.badgeSubtitle {
+  font-size: 0.62rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.55);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+/* Data Flow Connection - Elevator to IoT Badge */
+.dataFlow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.flowSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.flowPath {
+  stroke: var(--flow-color);
+  stroke-width: 1.5;
+  fill: none;
+  stroke-dasharray: 6 8;
+  stroke-linecap: round;
+  animation: flowDash 4s linear infinite;
+}
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -28;
+/* Technical Callout Labels - Around Elevator */
+.calloutsLayer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.callout {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: opacity 300ms ease;
+}
+
+.calloutConnector {
+  position: absolute;
+  width: 2px;
+  height: 32px;
+  background: linear-gradient(180deg, var(--flow-color), transparent);
+  border-radius: 1px;
+  bottom: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.5;
+}
+
+.calloutConnector::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--flow-color);
+  opacity: 0.7;
+  box-shadow: 0 0 8px var(--flow-color);
+}
+
+.calloutLabel {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+  text-align: center;
+  line-height: 1.2;
+  white-space: pre-line;
+  text-transform: uppercase;
+}
+
+/* Live Indicator */
+.liveIndicator {
+  position: absolute;
+  bottom: clamp(16px, 2.5vw, 28px);
+  left: clamp(16px, 2.5vw, 28px);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 16px rgba(7, 27, 58, 0.08);
+}
+
+.liveDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: livePulse 2s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); box-shadow: 0 0 0 rgba(249, 115, 22, 0.4); }
+  50% { opacity: 1; transform: scale(1.2); box-shadow: 0 0 12px rgba(249, 115, 22, 0.6); }
+}
+
+.liveText {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Responsive - Tablet */
+@media (max-width: 1024px) {
+  .visualWrapper {
+    min-height: 520px;
+    border-radius: 20px;
+  }
+
+  .elevatorWrapper {
+    padding: clamp(20px, 3.5vw, 36px);
+  }
+
+  .elevatorImage {
+    max-width: 420px;
+  }
+
+  .iotBadge {
+    top: 16px;
+    right: 16px;
+  }
+
+  .badgeInner {
+    padding: 12px 16px;
+  }
+
+  .badgeTitle {
+    font-size: 0.85rem;
+  }
+
+  .badgeSubtitle {
+    font-size: 0.58rem;
+  }
+
+  .calloutLabel {
+    font-size: 0.6rem;
+  }
+
+  .liveIndicator {
+    bottom: 16px;
+    left: 16px;
+    padding: 6px 12px;
+  }
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+  .visualWrapper {
+    min-height: 480px;
+    border-radius: 16px;
+    max-width: 100%;
+  }
+
+  .elevatorWrapper {
+    padding: 24px 16px 40px;
+  }
+
+  .elevatorImage {
+    max-width: 100%;
+    border-radius: 12px;
+  }
+
+  .shaftOverlay {
+    width: 90%;
+    height: 92%;
+  }
+
+  .iotBadge {
+    top: 12px;
+    right: 12px;
+  }
+
+  .badgeInner {
+    padding: 10px 14px;
+  }
+
+  .badgeTag {
+    font-size: 0.55rem;
+  }
+
+  .badgeSignal {
+    width: 18px;
+    height: 18px;
+  }
+
+  .badgeTitle {
+    font-size: 0.8rem;
+  }
+
+  .badgeSubtitle {
+    font-size: 0.55rem;
+  }
+
+  .calloutsLayer {
+    display: none; /* Hide callouts on mobile to avoid clutter */
+  }
+
+  .dataFlow {
+    display: none; /* Simplify on mobile */
+  }
+
+  .liveIndicator {
+    bottom: 12px;
+    left: 12px;
+    padding: 6px 10px;
+  }
+
+  .liveText {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .visualWrapper {
+    min-height: 420px;
+    border-radius: 14px;
+  }
+
+  .elevatorWrapper {
+    padding: 20px 12px 36px;
+  }
+
+  .elevatorImage {
+    border-radius: 10px;
+  }
+
+  .shaftOverlay {
+    width: 92%;
+    height: 94%;
+  }
+
+  .iotBadge {
+    top: 10px;
+    right: 10px;
+  }
+
+  .badgeInner {
+    padding: 8px 12px;
+  }
+
+  .badgeTag {
+    display: none; /* Hide tag on very small screens */
+  }
+
+  .badgeTitle {
+    font-size: 0.75rem;
+  }
+
+  .badgeSubtitle {
+    font-size: 0.5rem;
+  }
+
+  .liveIndicator {
+    bottom: 10px;
+    left: 10px;
+    padding: 5px 10px;
+  }
+
+  .liveDot {
+    width: 6px;
+    height: 6px;
+  }
+
+  .liveText {
+    font-size: 0.6rem;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .elevatorImage {
+    transition: none;
+  }
+
+  .flowPath {
+    animation: none;
+  }
+
+  .flowNode {
+    animation: none;
+    opacity: 0.6;
+  }
+
+  .liveDot {
+    animation: none;
+    opacity: 0.8;
+  }
+}
+  }
+}
+
+.flowNode {
+  animation: nodePulse 2.5s ease-in-out infinite;
+}
+
+.flowNode:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.flowNode:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+@keyframes nodePulse {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.3); }
+}

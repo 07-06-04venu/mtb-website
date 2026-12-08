@@ -1,0 +1,310 @@
+/**
+ * MTB IoT Smart Elevator Monitoring Visualization Styles
+ * Professional corporate technology infographic styling
+ */
+
+.visualization {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.75;
+  min-height: 380px;
+  max-height: 520px;
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  font-family: var(--font-sans);
+}
+
+.backgroundPattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(11, 27, 61, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 27, 61, 0.02) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.visualization {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  gap: clamp(16px, 3vw, 28px);
+  padding: clamp(20px, 3vw, 32px);
+  align-items: center;
+  justify-items: center;
+}
+
+.cardRow {
+  display: flex;
+  gap: clamp(16px, 3vw, 28px);
+  width: 100%;
+  justify-content: center;
+}
+
+.cardRow:first-child {
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+
+.cardRow:last-child {
+  grid-column: 1 / -1;
+  grid-row: 3;
+}
+
+.card {
+  flex: 1;
+  max-width: 260px;
+  min-width: 200px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent);
+}
+
+.cardInner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(16px, 2.5vw, 22px);
+  height: 100%;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--orange-100);
+  color: var(--accent-dark);
+  flex-shrink: 0;
+}
+
+.icon {
+  stroke-width: 2;
+}
+
+.hubWrapper {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  z-index: 2;
+}
+
+.hub {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hubOuterRing {
+  position: absolute;
+  inset: -16px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(249, 115, 22, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+  animation: hubBreathe 4s ease-in-out infinite;
+}
+
+@keyframes hubBreathe {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.08); opacity: 0.9; }
+}
+
+.hubMiddleRing {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.hubInner {
+  position: relative;
+  width: clamp(80px, 12vw, 110px);
+  height: clamp(80px, 12vw, 110px);
+  border-radius: 50%;
+  background: var(--brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 0 0 4px var(--bg),
+    0 0 0 6px var(--line),
+    var(--shadow-lg),
+    inset 0 -8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.hubIcon {
+  stroke: #fff;
+  stroke-width: 1.6;
+}
+
+.hubLabels {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.hubTitle {
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.hubSubtitle {
+  font-size: clamp(0.85rem, 1.1vw, 0.95rem);
+  font-weight: 400;
+  color: var(--accent-dark);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.connectorsLayer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: visible;
+}
+
+.connector {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+}
+
+.connector:nth-child(1) { top: 0; left: 0; transform-origin: 100% 100%; }
+.connector:nth-child(2) { top: 0; right: 0; transform-origin: 0% 100%; }
+.connector:nth-child(3) { bottom: 0; left: 0; transform-origin: 100% 0%; }
+.connector:nth-child(4) { bottom: 0; right: 0; transform-origin: 0% 0%; }
+
+.connectorLine {
+  stroke-dasharray: 8 6;
+  stroke-dashoffset: 0;
+  animation: connectorFlow 3s linear infinite;
+}
+
+@keyframes connectorFlow {
+  to { stroke-dashoffset: -28; }
+}
+
+.connectorNode {
+  filter: drop-shadow(0 0 3px var(--accent));
+}
+
+@media (max-width: 1024px) {
+  .visualization {
+    grid-template-rows: auto auto 1fr auto;
+    gap: clamp(12px, 2.5vw, 20px);
+    padding: clamp(16px, 2.5vw, 24px);
+    min-height: 420px;
+  }
+  .cardRow { flex-wrap: wrap; }
+  .card { flex: 1 1 calc(50% - 12px); max-width: none; }
+  .hubWrapper { grid-row: 3; }
+  .cardRow:last-child { grid-row: 4; }
+}
+
+@media (max-width: 640px) {
+  .visualization {
+    grid-template-rows: auto repeat(4, auto) auto;
+    grid-template-columns: 1fr;
+    gap: clamp(10px, 2vw, 16px);
+    padding: clamp(14px, 3vw, 20px);
+    min-height: auto;
+    aspect-ratio: auto;
+  }
+  .cardRow { flex-direction: column; width: 100%; gap: 12px; }
+  .cardRow:first-child { grid-row: 2; }
+  .cardRow:nth-child(2) { grid-row: 3; }
+  .cardRow:nth-child(3) { grid-row: 4; }
+  .cardRow:nth-child(4) { grid-row: 5; }
+  .cardRow:last-child { grid-row: 6; }
+  .hubWrapper { grid-row: 1; order: -1; }
+  .card { flex: none; width: 100%; max-width: none; }
+  .cardInner { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; }
+  .content { text-align: left; flex: 1; }
+  .title, .description { white-space: normal; }
+  .iconWrapper { width: 40px; height: 40px; }
+  .hubInner { width: 72px; height: 72px; }
+  .connectorsLayer { display: none; }
+  .statusIndicator { top: 12px; right: 12px; width: 7px; height: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hubOuterRing, .statusIndicator, .connectorLine { animation: none; }
+  .card:hover { transform: none; }
+}
+
+@media (forced-colors: active) {
+  .card { border: 2px solid currentColor; }
+  .hubInner { border: 3px solid currentColor; }
+  .iconWrapper { background: transparent; border: 2px solid currentColor; }
+  .statusIndicator { background: currentColor; border: 2px solid currentColor; }
+  .connectorLine { stroke: currentColor; }
+  .connectorNode { fill: currentColor; }
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.25;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.description {
+  font-size: clamp(0.8rem, 1.1vw, 0.875rem);
+  font-weight: 400;
+  color: var(--ink-muted);
+  line-height: 1.35;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.statusIndicator {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 0 2px var(--bg), 0 0 8px var(--success);
+  animation: statusPulse 3s ease-in-out infinite;
+}
+
+@keyframes statusPulse {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.1); }
+}

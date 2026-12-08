@@ -1,0 +1,163 @@
+:root {
+  /* ===== Brand Palette - MTB Navy & Orange ===== */
+  --navy-950: #040915;
+  --navy-900: #060d1f;
+  --navy-800: #081126;
+  --navy-700: #0b1b3d;
+  --navy-600: #10264f;
+  --navy-500: #16335f;
+  --navy-400: #1f3d6e;
+  --royal-500: #2563eb;
+  --royal-100: #dbeafe;
+  --orange-500: #f97316;
+  --orange-600: #ea580c;
+  --orange-700: #c2410c;
+  --orange-100: #ffedd5;
+  --orange-50: #fff7ed;
+
+  /* ===== Neutral Palette - Slate & White ===== */
+  --slate-950: #020617;
+  --slate-900: #0f172a;
+  --slate-800: #1e293b;
+  --slate-700: #334155;
+  --slate-600: #475569;
+  --slate-500: #64748b;
+  --slate-400: #94a3b8;
+  --slate-300: #cbd5e1;
+  --slate-200: #e2e8f0;
+  --slate-100: #f1f5f9;
+  --slate-50: #f8fafc;
+  --white: #ffffff;
+
+  /* ===== Semantic Color Aliases ===== */
+  --bg: #ffffff;
+  --bg-soft: #f6f8fb;
+  --bg-muted: #eef2f7;
+  --ink: #0b1b3d;
+  --ink-soft: #334155;
+  --ink-muted: #64748b;
+  --ink-faint: #94a3b8;
+  --line: #e4e9f0;
+  --line-strong: #cbd5e1;
+  --brand: #0b1b3d;
+  --brand-dark: #081126;
+  --brand-light: #10264f;
+  --accent: #f97316;
+  --accent-dark: #ea580c;
+  --accent-soft: #ffedd5;
+  --success: #16a34a;
+  --success-soft: #dcfce7;
+  --warning: #f59e0b;
+  --warning-soft: #fef3c7;
+  --error: #dc2626;
+  --error-soft: #fef2f2;
+  --whatsapp: #25d366;
+
+  /* ===== Shape & Depth ===== */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Layered shadow system */
+  --shadow-xs: 0 1px 2px rgba(11, 27, 61, 0.04);
+  --shadow-sm: 0 2px 8px rgba(11, 27, 61, 0.06);
+  --shadow-md: 0 8px 24px rgba(11, 27, 61, 0.08);
+  --shadow-lg: 0 16px 48px rgba(11, 27, 61, 0.1);
+  --shadow-xl: 0 24px 64px rgba(11, 27, 61, 0.12);
+  --shadow-inner: inset 0 2px 4px rgba(11, 27, 61, 0.04);
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.35);
+
+  /* ===== Layout ===== */
+  --container: 1200px;
+  --container-narrow: 960px;
+  --header-h: 82px;
+  --header-h-compact: 64px;
+  --section-pad: clamp(72px, 10vw, 120px);
+  --section-pad-sm: clamp(48px, 7vw, 80px);
+  --gap: clamp(20px, 3vw, 32px);
+  --gap-sm: clamp(12px, 2vw, 20px);
+
+  /* ===== Typography ===== */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Type scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+  --text-5xl: 3rem;       /* 48px */
+  --text-6xl: 3.75rem;    /* 60px */
+
+  /* Fluid type */
+  --display: clamp(2.5rem, 6vw, 4.5rem);
+  --h1: clamp(2rem, 4.5vw, 3.5rem);
+  --h2: clamp(1.75rem, 3.5vw, 2.5rem);
+  --h3: clamp(1.375rem, 2.5vw, 1.75rem);
+  --h4: clamp(1.125rem, 1.8vw, 1.375rem);
+  --lead: clamp(1.0625rem, 1.6vw, 1.25rem);
+  --body: 1rem;
+  --small: 0.875rem;
+  --caption: 0.8125rem;
+
+  /* Font weights */
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* Line heights */
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+  --leading-loose: 1.8;
+
+  /* Letter spacing */
+  --tracking-tight: -0.03em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  --tracking-wider: 0.1em;
+
+  /* ===== Transitions & Motion ===== */
+  --transition-fast: 120ms cubic-bezier(0.25, 0.8, 0.35, 1);
+  --transition: 220ms cubic-bezier(0.25, 0.8, 0.35, 1);
+  --transition-slow: 320ms cubic-bezier(0.25, 0.8, 0.35, 1);
+  --transition-spring: 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ===== Z-Index Scale ===== */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 300;
+  --z-popover: 400;
+  --z-tooltip: 500;
+  --z-toast: 600;
+}
+
+/* ===== Dark mode support (future-ready) ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Kept for future - currently light-only brand */
+  }
+}
+
+/* ===== High contrast mode ===== */
+@media (forced-colors: active) {
+  :root {
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+    --shadow-xl: none;
+  }
+}
