@@ -5,6 +5,9 @@ node_modules/
 dist/
 dist-ssr/
 
+# OpenSpec changes
+openspec/
+
 # Local env files
 .env
 .env.local
